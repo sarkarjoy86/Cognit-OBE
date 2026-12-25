@@ -2,12 +2,32 @@
 
 > **An All-in-One Academic Operating System for Outcome-Based Education (OBE) Analytics, Washington Accord / BAETE Accreditation Automation, Sessional & IDP Evaluation, and AI-Powered Question Paper Engineering.**
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-059669?style=for-the-badge)](https://github.com/sarkarjoy86/Cognit-OBE/releases/latest)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Interactive_Demo-10b981?style=for-the-badge&logo=vercel)](https://cognit-obe-demo.vercel.app/)
+[![Web Portal](https://img.shields.io/badge/Production_Web-Subscription_Portal-0f172a?style=for-the-badge&logo=vercel)](https://student-outcome-analyzer.vercel.app/)
+[![Release](https://img.shields.io/badge/Desktop_Release-v1.0.0-059669?style=for-the-badge)](https://github.com/sarkarjoy86/Cognit-OBE/releases/latest)
 [![Platform](https://img.shields.io/badge/Desktop-Windows_10%2F11_(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/sarkarjoy86/Cognit-OBE/releases/latest)
 [![Accreditation](https://img.shields.io/badge/Compliant-BAETE_%26_Washington_Accord-1d4ed8?style=for-the-badge)](#4-automated-obe-reports--baete-accreditation-intelligence)
 [![Exports](https://img.shields.io/badge/Export_Suite-Word_.docx_%7C_Excel_.xlsx_%7C_PDF-ea580c?style=for-the-badge)](#8-institutional-document--export-suite-matrix)
-[![SaaS Ready](https://img.shields.io/badge/Deployment-Desktop_%2B_Cloud_SaaS-7c3aed?style=for-the-badge)](#9-saas-deployment-institutional-onboarding--roadmap)
 [![License](https://img.shields.io/badge/License-Proprietary_%7C_All_Rights_Reserved-dc2626?style=for-the-badge)](LICENSE)
+
+---
+
+## 🚀 Try Cognit OBE Live — Interactive Demo & Cloud Web Portal
+
+> [!TIP]
+> ### ✨ Interactive Live Demo (Instant 1-Click Access — No Account Needed)
+> Want to explore **Cognit OBE** before installing or subscribing? Launch our full interactive read-only sandbox directly in your browser:
+>
+> ### 👉 **[Launch Cognit OBE Interactive Demo → `https://cognit-obe-demo.vercel.app`](https://cognit-obe-demo.vercel.app/)**
+>
+> - **1-Click Portal Switcher:** Instantly explore both the **Teacher Portal** and **Institutional Admin Portal** with zero registration.
+> - **Complete Realistic Dataset:** Pre-loaded with **30 sample students**, Theory (`CSE 313`), Sessional/Lab (`CSE 314` with rubric-by-rubric criteria), IDP (`CSE 301`), AI Question Paper Studio, 5-column Rubrics, 7-Tab Automated OBE Reports, BAETE CQI, 4-Year PO Recommendation, and the 26-item Student Course Survey.
+> - **Safe Read-Only Preview:** Click through every screen, chart, heatmap, and workflow freely (saving/exporting is locked in demo mode).
+
+### 🌐 Live Production Cloud Portal (Ready for Institutional Use)
+- **Production URL:** **[`https://student-outcome-analyzer.vercel.app`](https://student-outcome-analyzer.vercel.app/)**
+- **Status:** Fully deployed, live, and production-ready for universities and engineering departments.
+- **Access Policy:** Anyone can visit the sign-in portal, however **signing in and accessing live institutional workspaces requires authorized credentials**, which are provisioned upon completing an institutional subscription with the **Cognit OBE** team.
 
 ---
 
@@ -398,7 +418,7 @@ graph TD
 
 ### Upcoming Product Roadmap
 - [ ] **Digitally Signed Commercial Windows Releases**: Microsoft Trusted Signing / CA Code Signing so every installer and portable executable passes Windows 11 Smart App Control & SmartScreen with zero warnings.
-- [ ] **Interactive Public Demo / Sandbox Environment**: Guided evaluation sandbox for universities and accreditation teams to explore every module live.
+- [x] **Interactive Public Demo / Sandbox Environment**: Live at [`https://cognit-obe-demo.vercel.app`](https://cognit-obe-demo.vercel.app/) for universities and accreditation teams to explore every module live.
 - [ ] **Full Multi-Tenant SaaS Billing & Self-Serve Onboarding**: Automated university workspace provisioning and subscription management.
 - [ ] **Cross-Platform Desktop Expansion**: macOS (`.dmg`) and Linux (`.AppImage`) desktop builds alongside Windows x64.
 
