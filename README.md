@@ -24,10 +24,11 @@
 > - **Complete Realistic Dataset:** Pre-loaded with **30 sample students**, Theory (`CSE 313`), Sessional/Lab (`CSE 314` with rubric-by-rubric criteria), IDP (`CSE 301`), AI Question Paper Studio, 5-column Rubrics, 7-Tab Automated OBE Reports, BAETE CQI, 4-Year PO Recommendation, and the 26-item Student Course Survey.
 > - **Safe Read-Only Preview:** Click through every screen, chart, heatmap, and workflow freely (saving/exporting is locked in demo mode).
 
-### 🌐 Live Production Cloud Portal (Ready for Institutional Use)
-- **Production URL:** **[`https://student-outcome-analyzer.vercel.app`](https://student-outcome-analyzer.vercel.app/)**
-- **Status:** Fully deployed, live, and production-ready for universities and engineering departments.
-- **Access Policy:** Anyone can visit the sign-in portal, however **signing in and accessing live institutional workspaces requires authorized credentials**, which are provisioned upon completing an institutional subscription with the **Cognit OBE** team.
+### 🌐 SaaS Subscription Access — Use Either Cloud Web Portal or Windows Desktop (`.exe`)
+**Cognit OBE** is offered as a **SaaS (Software-as-a-Service) platform** available on **both Web and Windows Desktop**:
+- **Cloud Web Portal:** **[`https://student-outcome-analyzer.vercel.app`](https://student-outcome-analyzer.vercel.app/)** — Works directly in any modern browser with zero installation.
+- **Windows Desktop App (`.exe`):** Download from the **[Official Releases Page](https://github.com/sarkarjoy86/Cognit-OBE/releases/latest)** — Dedicated native desktop experience synced in real time with the same cloud workspace.
+- **One Subscription, Full Flexibility:** Universities, faculties, and departments can subscribe to **Cognit OBE** as a SaaS service directly from our team. Once subscribed, your institution receives authorized login credentials that work seamlessly across **both the Web Portal and the Windows `.exe` Desktop App** — faculty and admins can use whichever platform they prefer. *(Both portals can be opened freely, but signing in to live institutional workspaces requires active SaaS subscription credentials.)*
 
 ---
 
